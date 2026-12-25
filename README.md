@@ -8,7 +8,7 @@ Dhaka, Bangladesh
 
 <br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=googlechrome&logoColor=white)](https://tanbir-dev.me)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=googlechrome&logoColor=white)](https://tanbirx.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0F172A?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/tanbir-hasan-638075345/)
 [![Email](https://img.shields.io/badge/Email-0F172A?style=flat-square&logo=gmail&logoColor=white)](mailto:tanbirhasan569@gmail.com)
 [![Codeforces](https://img.shields.io/badge/Codeforces-0F172A?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Tanbir_hasan)
@@ -61,6 +61,6 @@ Backend-focused software engineer who builds production-ready REST APIs with Dja
 
 <div align="center">
 
-[tanbir-dev.me](https://tanbir-dev.me) &nbsp;·&nbsp; tanbirhasan569@gmail.com
+[tanbirx.dev](https://tanbirx.dev) &nbsp;·&nbsp; tanbirhasan569@gmail.com
 
 </div>
