@@ -2,7 +2,7 @@
 
 # Tanbir Hasan
 
-**Software Engineer** &nbsp;·&nbsp; Python & Django &nbsp;·&nbsp; REST APIs
+**Software Engineer & Software Developer** &nbsp;·&nbsp; Full-Stack Django & React Developer &nbsp;·&nbsp; Python & Django &nbsp;·&nbsp; REST APIs
 
 Dhaka, Bangladesh
 
